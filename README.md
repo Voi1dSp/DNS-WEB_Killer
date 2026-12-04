@@ -139,10 +139,6 @@ Crypto donations:
 - **Bitcoin (BTC):** `bc1qj5s9cf9mh5ukg8k2qdr7vyqn4yegmdr36sf6g7`
 - **Ethereum (ETH):** `0xF4Ee4672B969A69D3d27687F3AFAdC40De585Aca`
 
-### License
-
-MIT — see the `LICENSE` file. Add it before publishing if it is missing.
-
 ---
 
 ## Русский
@@ -271,6 +267,4 @@ ipconfig /flushdns
 - **Bitcoin (BTC):** `bc1qj5s9cf9mh5ukg8k2qdr7vyqn4yegmdr36sf6g7`
 - **Ethereum (ETH):** `0xF4Ee4672B969A69D3d27687F3AFAdC40De585Aca`
 
-### Лицензия
-
-MIT — см. файл `LICENSE`. Если файла ещё нет, добавьте его при публикации.
+----------------------------------------------------------------------------------------------------------------------------
